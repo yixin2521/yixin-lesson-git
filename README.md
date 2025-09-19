@@ -1,4 +1,6 @@
 #README
 following is the description of the code
 make some revision
-123
+ctrl + s
+try to use GUI interface
+2nd trail
